@@ -1,0 +1,1 @@
+here is better than wht ai would write https://reactnative.dev/docs/flexbox#flex
